@@ -1,0 +1,48 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  v2112                                |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       dictionary;
+    object      topoSetDict;
+}
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+actions
+(
+ ///inlet2
+      {
+            name        inletFaceSet2;
+            type        faceSet;
+            action      new;
+            source      boxToFace;
+            sourceInfo
+            {
+               box (0.0650000 0.2999002 0.00000) (0.0750000 0.30020222000 0.00260000);
+              
+            }
+
+        }
+        
+
+///outlet
+      {
+            name        outletFaceSet3;
+            type        faceSet;
+            action      new;
+            source      boxToFace;
+            sourceInfo
+            {
+               box (0.13990000 -0.0002 0.00000) (0.1405020 0.02 0.0050000);
+              
+            }
+
+        }
+       
+        
+);
